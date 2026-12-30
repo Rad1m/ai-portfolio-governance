@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 312" width="1000" height="312" role="img" aria-labelledby="title desc">
+<title id="title">Which projects fit the available weeks?</title>
+<desc id="desc">Eight specialist-weeks support five weeks for A and three for B. Nine allow three for B and six for C, increasing net annual capacity value by CHF 4,250.</desc>
+<rect width="1000" height="312" rx="14" fill="#f3f6f9"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#122c44">
+<text x="32" y="42" font-size="24" font-weight="bold">What one more specialist-week changes</text>
+<g font-size="14" font-weight="bold" letter-spacing="1.2" fill="#42596c">
+<text x="32" y="86">CAPACITY</text><text x="180" y="86">ALLOCATION BY PROJECT</text><text x="965" y="86" text-anchor="end">NET VALUE</text></g>
+<path stroke="#ced9e3" d="M32 98H967M32 247H967"/>
+<g font-size="20" font-weight="bold"><text x="32" y="143">8 weeks</text><text x="32" y="209">9 weeks</text>
+<text x="965" y="143" text-anchor="end">CHF 40,000</text><text x="965" y="209" text-anchor="end">CHF 44,250</text></g>
+<rect x="180" y="112" width="318" height="48" rx="6" fill="#163f62"/><rect x="502" y="112" width="188" height="48" rx="6" fill="#00756b"/>
+<rect x="180" y="178" width="188" height="48" rx="6" fill="#00756b"/><rect x="372" y="178" width="382" height="48" rx="6" fill="#655393"/>
+<g font-size="17" fill="white" font-weight="bold" text-anchor="middle">
+<text x="339" y="142">A · Evidence brief (5)</text><text x="596" y="142">B · Routing (3)</text>
+<text x="274" y="208">B · Routing (3)</text><text x="563" y="208">C · Forecast commentary (6)</text></g>
+<text x="32" y="282" font-size="17" fill="#42596c">Illustrative 12-month capacity value after build and running costs. Build budget capped at CHF 80,000.</text>
+</g></svg>
